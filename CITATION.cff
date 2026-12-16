@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+title: "Agentic Publication Protocol (APP)"
+message: "If you use the Agentic Publication Protocol to package or cite research, please cite the accompanying paper."
+type: software
+authors:
+  - family-names: Lu
+    given-names: Sirui
+    affiliation: "Max-Planck-Institut für Quantenoptik and Munich Center for Quantum Science and Technology"
+  - family-names: Qi
+    given-names: Xiao-Liang
+    affiliation: "Stanford University"
+repository-code: "https://github.com/LionSR/AgenticPublicationProtocol"
+url: "https://agenticpapers.app/"
+date-released: "2026-12-17"
+keywords:
+  - scientific publishing
+  - AI agents
+  - reproducibility
+  - AGENTS.md
+preferred-citation:
+  type: article
+  title: "Agentic Publication Protocol: An Attempt to Modernize Scientific Publication"
+  authors:
+    - family-names: Lu
+      given-names: Sirui
+    - family-names: Qi
+      given-names: Xiao-Liang
+  year: 2026
+  identifiers:
+    - type: other
+      value: "arXiv:2606.27386"
+      description: "arXiv preprint"
+  url: "https://arxiv.org/abs/2606.27386"
