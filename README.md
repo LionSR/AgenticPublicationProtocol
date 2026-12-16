@@ -216,6 +216,14 @@ The registry checks the release and lists it, or asks an editor to look first. Y
 
 Contributions to the protocol, templates, documentation, validation behavior, and official APP workflow skills are welcome. Reusable field-specific or authoring skills can also live in independent repositories and be referenced from APP publications. See [`CONTRIBUTING.md`](CONTRIBUTING.md) for the boundary between official APP repo changes and external skill contributions.
 
+## Citation & Adoption
+
+If you package or cite research with the Agentic Publication Protocol, use GitHub's **Cite this repository** button (backed by [`CITATION.cff`](CITATION.cff)) or cite:
+
+> S. Lu and X.-L. Qi, *Agentic Publication Protocol: An Attempt to Modernize Scientific Publication*, [arXiv:2606.27386](https://arxiv.org/abs/2606.27386) (2026).
+
+Browse registered APP papers at [agenticpapers.app/papers/](https://agenticpapers.app/papers/) and see downstream adoption and press coverage at [sirui-lu.com/projects/agentic-publication-protocol/impact/](https://sirui-lu.com/projects/agentic-publication-protocol/impact/).
+
 ## License
 
 `PROTOCOL.md`: CC-BY-4.0. Skills and templates: MIT.
